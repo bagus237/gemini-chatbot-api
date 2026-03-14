@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Brilink AI Chatbot</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <section class="chat-card">
+        <header class="card-header">
+          <img src="/logo.svg" alt="BRI Logo" class="logo" />
+          <h1 class="title">Brilink Customer Service</h1>
+        </header>
+        <div id="chat-box" class="chat-box" aria-live="polite"></div>
+        <form id="chat-form" class="chat-form" action="#">
+          <input id="user-input" class="chat-input" type="text" placeholder="Ketik pesan Anda..." autocomplete="off" />
+          <button type="submit" class="send-btn">Kirim</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
